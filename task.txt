@@ -1,0 +1,12 @@
+Date time
+1. i want current date
+2. i want current time
+3. current datetime /current-datetime
+4. i want year /current-year
+5. i want month /current-month
+6. i want day /current-day -> sunday, monday
+7. i want day date /current-daydate
+
+http method - get()
+endpoint -> /current-date
+            /current-time
